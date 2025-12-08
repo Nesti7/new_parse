@@ -1,0 +1,3 @@
+MAINCOD/*.py filter=git-crypt diff=git-crypt
+ТЗ filter=git-crypt diff=git-crypt
+"Уже сделано.txt" filter=git-crypt diff=git-crypt

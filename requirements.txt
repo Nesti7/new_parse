@@ -1,0 +1,8 @@
+requests
+fake_useragent
+beautifulsoup4
+lxml
+tenacity
+playwright
+playwright-stealth
+numpy

@@ -1,0 +1,8 @@
+Error at 2025-12-08 13:44:28
+URL: https://www.wildberries.ru/catalog/274751156/feedbacks
+Error: 'module' object is not callable
+Traceback:
+Traceback (most recent call last):
+  File "/home/rom/ПРоектики/wb_parser_project/MAINCOD/wildberries_scraper.py", line 628, in fetch_product_page
+    stealth(page)
+TypeError: 'module' object is not callable

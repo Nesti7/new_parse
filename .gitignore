@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# venv
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug files
+debug_page.html
+debug_screenshot.png
+debug_anti_bot_page.html
+debug_screenshot_anti_bot_failed.png
+debug_anti_bot_page_failed.html
+
+# Proxy files (confidential)
+proxys_*.txt
+*.key
+
